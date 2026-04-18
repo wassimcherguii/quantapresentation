@@ -1,0 +1,249 @@
+{
+  "slide1": {
+    "title": "Atelier de préparation au Projet de Fin d'Études",
+    "subtitle": "",
+    "presentedByLabel": "Présenté par :",
+    "presentedBy": "Un membre de Quanta – Chergui Abderrahim Wassim",
+    "institutionLabel": "Établissement :",
+    "institution": "Université d'Alger 1",
+    "dateLabel": "Date :",
+    "date": "18/04/2026",
+    "imageAlt": "Visuel de l’atelier de préparation au PFE"
+  },
+  "slide2": {
+    "title": "Présentation de l’intervenant",
+    "p1": "Je suis un étudiant déjà diplômé, titulaire d’un Master en Intelligence Artificielle.",
+    "p2": "Membre fier de Quanta, j’ai eu l’opportunité de présenter avec succès mon mémoire de 3ᵉ année ainsi que mon mémoire de Master.",
+    "p3": "Aujourd’hui, je suis ici pour partager mon expérience, mes conseils pratiques et les bonnes méthodes à adopter afin de réussir votre soutenance.",
+    "p4": "Cet atelier sera interactif, avec des échanges, des conseils concrets et des retours d’expérience réels.",
+    "imageAlt": "Photo de l’intervenant"
+  },
+  "slide3": {
+    "title": "Ressources de l’atelier",
+    "body": "Tous les documents utiles pour cet atelier et pour votre mémoire—guides, exemples et références—sont regroupés dans un dossier partagé. Ouvrez-le pour consulter et apprendre à votre rythme.",
+    "cta": "Ouvrir le dossier Google Drive",
+    "ctaHint": "S’ouvre dans un nouvel onglet"
+  },
+  "slide4": {
+    "title": "PDF de référence — aperçu",
+    "body": "Faites défiler dans le cadre pour lire le document. Si l’aperçu reste vide, connectez-vous à Google ou ouvrez le fichier ci-dessous.",
+    "iframeTitle": "Aperçu PDF sur Google Drive",
+    "openInDrive": "Ouvrir le PDF dans Google Drive",
+    "enterFullscreen": "Aperçu plein écran",
+    "exitFullscreen": "Taille normale"
+  },
+  "slide5": {
+    "title": "Objectif de la soutenance",
+    "intro": "Dans cet atelier, nous partons du principe que chacun d’entre vous possède déjà un projet de mémoire.",
+    "aimLead": "L’objectif principal de la soutenance est de démontrer que :",
+    "b1": "Vous avez bien compris le problème étudié",
+    "b2": "Ce problème est pertinent dans votre domaine",
+    "b3": "Le sujet est digne d’intérêt et mérite une solution",
+    "b4": "Il représente un véritable défi scientifique ou technique",
+    "phaseLead": "Après une période de recherche, d’apprentissage et d’expérimentation :",
+    "b5": "Vous avez obtenu des résultats concrets",
+    "b6": "Ces résultats sont analysés et discutés dans votre mémoire",
+    "closing": "👉 La soutenance consiste donc à présenter ce parcours de manière claire, logique et convaincante"
+  },
+  "slide6": {
+    "kicker": "Suite",
+    "title": "La soutenance, en image",
+    "imageAlt": "Illustration abstraite en prolongement de la diapositive sur l’objectif de la soutenance"
+  },
+  "slide7": {
+    "title": "Sources d’information fiables",
+    "intro": "Pour réussir votre mémoire, il est essentiel d’utiliser des sources fiables, reconnues et académiques que les enseignants acceptent.",
+    "platformsHeading": "🔎 Plateformes recommandées",
+    "platforms": [
+      { "name": "Google Scholar", "href": "http://scholar.google.fr/" },
+      { "name": "Google Books", "href": "http://books.google.fr/" },
+      { "name": "Economics Search Engine", "href": "http://ese.rfe.org/" },
+      { "name": "Isidore", "href": "http://www.rechercheisidore.fr/" },
+      { "name": "Theses.fr", "href": "http://www.theses.fr/" },
+      { "name": "Profusion Chimie", "href": "http://www.profusion-chimie.1s.fr" }
+    ],
+    "articlesHeading": "📚 Accès à des articles scientifiques",
+    "articles": [],
+    "noteHeading": "⚠️ Remarque importante",
+    "notes": [
+      "La plupart des enseignants n’acceptent pas Wikipédia comme source à citer",
+      "Cependant, Wikipédia reste utile pour comprendre un sujet et trouver des références (livres, articles, thèses)"
+    ],
+    "closing": "👉 L’objectif est d’utiliser des sources crédibles et vérifiables"
+  },
+  "slide8": {
+    "title": "Microsoft Word vs LaTeX",
+    "wordHeading": "🟦 Microsoft Word",
+    "wordBullets": [
+      "Facile à utiliser (interface graphique)",
+      "Prise en main rapide",
+      "Idéal pour les débutants",
+      "Bonne gestion des styles et table des matières",
+      "Peut devenir instable pour les longs documents complexes"
+    ],
+    "latexHeading": "🟩 LaTeX",
+    "latexBullets": [
+      "Basé sur du code (plus technique)",
+      "Très puissant pour les documents scientifiques",
+      "Gestion automatique parfaite (références, figures, équations)",
+      "Qualité professionnelle (mise en page optimale)",
+      "Demande un temps d’apprentissage"
+    ],
+    "conclusionHeading": "⚖️ Conclusion",
+    "conclusionItems": [
+      { "prefix": "Word → ", "emphasis": "rapide et accessible" },
+      { "prefix": "LaTeX → ", "emphasis": "puissant et professionnel" }
+    ],
+    "closing": "👉 Choisissez selon votre niveau et les exigences de votre encadrant"
+  },
+  "slide9": {
+    "title": "Travail en équipe et collaboration",
+    "intro": "Dans un projet de mémoire réalisé en équipe, une bonne organisation est essentielle.",
+    "imageAlt": "Visuel pour le travail en équipe et la collaboration sur un mémoire",
+    "rolesHeading": "🤝 Répartition des rôles",
+    "rolesBullets": [
+      { "before": "Un membre peut se concentrer davantage sur ", "emphasis": "la recherche" },
+      { "before": "Un autre peut se focaliser sur ", "emphasis": "la rédaction" },
+      { "plain": "Possibilité de répartir selon les compétences de chacun" }
+    ],
+    "collabHeading": "🔄 Collaboration continue",
+    "collabBullets": [
+      { "plain": "Échanger régulièrement des idées" },
+      { "before": "Donner et recevoir des ", "emphasis": "feedbacks constructifs" },
+      { "plain": "Relire et améliorer le travail ensemble" }
+    ],
+    "timeHeading": "⏱️ Gestion du temps",
+    "timeBullets": [
+      { "before": "Fixer des ", "emphasis": "deadlines claires" },
+      { "plain": "Suivre l’avancement du projet" }
+    ],
+    "supervisorHeading": "👨‍🏫 Communication avec l’encadrant",
+    "supervisorBullets": [
+      { "before": "Partager des ", "emphasis": "mises à jour régulières" },
+      { "plain": "Demander des retours pour rester sur la bonne voie" }
+    ],
+    "closingBefore": "👉 Une bonne collaboration = ",
+    "closingEmphasis": "travail plus efficace et meilleure qualité"
+  },
+  "slide10": {
+    "title": "Structure d’un mémoire",
+    "intro": "Un mémoire de fin d’études suit une structure claire et logique :",
+    "mainHeading": "📄 Éléments principaux :",
+    "mainBullets": [
+      { "emphasis": "Préface (avant-propos)", "tail": "Contexte personnel" },
+      { "emphasis": "Table des matières", "tail": "Navigation dans le document" },
+      { "emphasis": "Résumé (Abstract)", "tail": "Objectifs, résultats et portée" }
+    ],
+    "scientificHeading": "📚 Contenu scientifique :",
+    "scientificBullets": [
+      { "emphasis": "Introduction", "tail": "Présentation des objectifs et de la démarche" },
+      { "emphasis": "Partie principale", "tail": "Développement du travail" },
+      { "emphasis": "Conclusion", "tail": "Résultats et portée du projet" }
+    ],
+    "additionalHeading": "📎 Éléments complémentaires :",
+    "additionalBullets": [
+      { "emphasis": "Liste des sources", "tail": "Justification des informations" },
+      { "emphasis": "Bibliographie", "tail": "Références utilisées" },
+      { "emphasis": "Index", "tail": "Aide à la navigation" },
+      { "emphasis": "Annexes", "tail": "Données supplémentaires" }
+    ],
+    "closingBefore": "👉 Un bon mémoire = ",
+    "closingEmphasis": "structure claire + contenu cohérent"
+  },
+  "slide11": {
+    "title": "Exemple : Bon vs Mauvais Résumé (Abstract)",
+    "badHeading": "❌ Mauvais exemple",
+    "badBody": "Ce projet parle de l’intelligence artificielle et de son utilisation dans plusieurs domaines. Nous avons essayé différentes méthodes et obtenu des résultats intéressants. Ce travail est important et peut être amélioré dans le futur.",
+    "problemsHeading": "🔴 Problèmes :",
+    "problemsBullets": [
+      { "before": "Trop ", "emphasis": "général et vague" },
+      { "before": "Pas d’", "emphasis": "objectif clair" },
+      { "plain": "Méthodologie non expliquée" },
+      { "before": "Résultats ", "emphasis": "non précis" },
+      { "plain": "Manque de chiffres ou de preuves" }
+    ]
+  },
+  "slide12": {
+    "title": "Exemple : Bon vs Mauvais Résumé (Abstract)",
+    "goodHeading": "✅ Bon exemple",
+    "goodBody": "Ce mémoire propose un modèle de classification basé sur les réseaux de neurones pour la détection des fraudes bancaires. Nous avons utilisé un dataset de 50 000 transactions et appliqué une architecture CNN optimisée. Les résultats montrent une précision de 94 %, améliorant les méthodes existantes de 12 %. Ces résultats démontrent l’efficacité du modèle dans un contexte réel."
+  },
+  "slide13": {
+    "title": "Exemple : Bon vs Mauvais Résumé (Abstract)",
+    "strengthsHeading": "🟢 Points forts :",
+    "strengthsBullets": [
+      { "before": "Objectif ", "emphasis": "clair et précis" },
+      { "before": "Méthodologie ", "emphasis": "décrite" },
+      { "before": "Résultats ", "emphasis": "quantifiés" },
+      { "before": "Contribution ", "emphasis": "mesurable" },
+      { "before": "Langage ", "emphasis": "scientifique et professionnel" }
+    ]
+  },
+  "slide14": {
+    "title": "Apprendre Excel et LaTeX prend du temps",
+    "introBefore": "La maîtrise des outils comme ",
+    "introEmphasis1": "Excel",
+    "introBetween": " et ",
+    "introEmphasis2": "LaTeX",
+    "introAfter": " ne se fait pas en un jour.",
+    "realityHeading": "📊 Réalité :",
+    "realityBullets": [
+      { "before": "Excel demande du temps pour maîtriser les ", "emphasis": "formules, graphiques et analyses" },
+      { "before": "LaTeX nécessite d’apprendre une ", "emphasis": "logique basée sur le code" },
+      { "plain": "Les erreurs font partie du processus d’apprentissage" }
+    ],
+    "importantHeading": "🚀 Important :",
+    "importantBullets": [
+      "La perfection ne sera pas atteinte immédiatement",
+      "L’amélioration est progressive",
+      "Chaque essai vous rapproche d’un meilleur résultat"
+    ],
+    "closingBefore": "👉 L’objectif est de ",
+    "closingEmphasis": "progresser",
+    "closingAfter": ", pas d’être parfait dès le début"
+  },
+  "slide15": {
+    "title": "Comment citer correctement",
+    "inTextHeading": "✍️ Dans le texte (citation dans un paragraphe)",
+    "inTextBullets": [
+      "Selon Dupont (2020), l’intelligence artificielle améliore la détection des fraudes.",
+      "L’intelligence artificielle améliore la détection des fraudes (Dupont, 2020)."
+    ],
+    "inTextTipBefore": "👉 Utiliser : ",
+    "inTextTipEmphasis": "(Auteur, année)",
+    "refHeading": "📚 Dans la bibliographie (liste des références)",
+    "refExampleLead": "Dupont, J. (2020). ",
+    "refExampleTitle": "Analyse des systèmes intelligents",
+    "refExampleTail": ". Paris : Éditions Science.",
+    "formatLabel": "👉 Structure :",
+    "formatPattern": "Auteur. (Année). Titre. Éditeur / Journal"
+  },
+  "slide16": {
+    "title": "Conclusion",
+    "intro": "Au cours de cet atelier, nous avons vu les éléments essentiels pour réussir votre mémoire et votre soutenance :",
+    "bullets": [
+      { "before": "Comprendre et bien présenter votre ", "emphasis": "problématique" },
+      { "before": "Utiliser des ", "emphasis": "sources fiables" },
+      { "before": "Structurer correctement votre ", "emphasis": "mémoire" },
+      { "before": "Rédiger de manière ", "emphasis": "scientifique et claire" },
+      { "plain": "Collaborer efficacement en équipe" },
+      { "before": "Maîtriser progressivement les outils (", "emphasis": "Excel, LaTeX", "after": ")" }
+    ],
+    "closingBefore": "👉 La clé du succès est : ",
+    "closingEmphasis": "préparation, organisation et pratique"
+  },
+  "ui": {
+    "language": "Langue",
+    "rotateTitle": "Mode paysage",
+    "rotateBody": "Cette présentation est pensée pour un format large. Tournez votre téléphone pour un rendu optimal.",
+    "continue": "Continuer",
+    "lockLandscape": "Verrouiller le paysage",
+    "slideLabel": "Diapositive",
+    "of": "sur",
+    "next": "Suivant",
+    "prev": "Retour",
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  }
+}

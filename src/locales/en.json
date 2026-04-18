@@ -1,0 +1,249 @@
+{
+  "slide1": {
+    "title": "PFE Preparation Workshop",
+    "subtitle": "Final Year Project preparation workshop",
+    "presentedByLabel": "Presented by:",
+    "presentedBy": "A Quanta Member – Chergui Abderrahim Wassim",
+    "institutionLabel": "Institution:",
+    "institution": "University of Algiers 1",
+    "dateLabel": "Date:",
+    "date": "April 18, 2026",
+    "imageAlt": "Illustration for the PFE preparation workshop"
+  },
+  "slide2": {
+    "title": "About the Presenter",
+    "p1": "I am a graduate holding a Master’s degree in Artificial Intelligence.",
+    "p2": "A proud member of Quanta, I have successfully completed and defended both my third-year project and my Master’s thesis.",
+    "p3": "Today, I am here to share my experience, practical advice, and proven strategies to help you succeed in your thesis defense.",
+    "p4": "This workshop will be interactive, including discussions, practical tips, and real-life insights.",
+    "imageAlt": "Presenter portrait"
+  },
+  "slide3": {
+    "title": "Workshop resources",
+    "body": "All materials for this workshop and your thesis—guides, examples, and references—are in one shared folder. Open it anytime to read and learn at your own pace.",
+    "cta": "Open the Google Drive folder",
+    "ctaHint": "Opens in a new tab"
+  },
+  "slide4": {
+    "title": "Reference PDF — live preview",
+    "body": "Scroll inside the frame to read the document. If it stays blank, sign in to Google or open the file in a new tab below.",
+    "iframeTitle": "PDF preview on Google Drive",
+    "openInDrive": "Open PDF in Google Drive",
+    "enterFullscreen": "Full screen preview",
+    "exitFullscreen": "Normal size"
+  },
+  "slide5": {
+    "title": "Objective of the Defense",
+    "intro": "In this workshop, we assume that each of you already has a thesis project.",
+    "aimLead": "The main objective of the defense is to demonstrate that:",
+    "b1": "You clearly understand the problem you studied",
+    "b2": "The problem is relevant to your field",
+    "b3": "The topic is worth studying and solving",
+    "b4": "It represents a real scientific or technical challenge",
+    "phaseLead": "After a period of research, learning, and experimentation:",
+    "b5": "You have obtained concrete results",
+    "b6": "These results are analyzed and discussed in your thesis",
+    "closing": "👉 The defense is about presenting this journey in a clear, logical, and convincing way"
+  },
+  "slide6": {
+    "kicker": "Continuation",
+    "title": "The defense, visually",
+    "imageAlt": "Abstract illustration continuing the previous slide on the defense objective"
+  },
+  "slide7": {
+    "title": "Reliable Information Sources",
+    "intro": "To succeed in your thesis, it is essential to use reliable, recognized, and academic sources accepted by professors.",
+    "platformsHeading": "🔎 Recommended platforms",
+    "platforms": [
+      { "name": "Google Scholar", "href": "http://scholar.google.fr/" },
+      { "name": "Google Books", "href": "http://books.google.fr/" },
+      { "name": "Economics Search Engine", "href": "http://ese.rfe.org/" },
+      { "name": "Isidore", "href": "http://www.rechercheisidore.fr/" },
+      { "name": "Theses.fr", "href": "http://www.theses.fr/" },
+      { "name": "Profusion Chimie", "href": "http://www.profusion-chimie.1s.fr" }
+    ],
+    "articlesHeading": "📚 Access to scientific articles",
+    "articles": [],
+    "noteHeading": "⚠️ Important note",
+    "notes": [
+      "Most professors do not accept Wikipedia as a reference",
+      "However, it is useful for understanding topics and discovering sources (books, papers, theses)"
+    ],
+    "closing": "👉 The goal is to use credible and verifiable sources"
+  },
+  "slide8": {
+    "title": "Microsoft Word vs LaTeX",
+    "wordHeading": "🟦 Microsoft Word",
+    "wordBullets": [
+      "Easy to use (graphical interface)",
+      "Quick to learn",
+      "Ideal for beginners",
+      "Good handling of styles and table of contents",
+      "Can become unstable with long complex documents"
+    ],
+    "latexHeading": "🟩 LaTeX",
+    "latexBullets": [
+      "Code-based (more technical)",
+      "Very powerful for scientific documents",
+      "Excellent automatic handling (references, figures, equations)",
+      "Professional-quality formatting",
+      "Requires learning time"
+    ],
+    "conclusionHeading": "⚖️ Conclusion",
+    "conclusionItems": [
+      { "prefix": "Word → ", "emphasis": "fast and accessible" },
+      { "prefix": "LaTeX → ", "emphasis": "powerful and professional" }
+    ],
+    "closing": "👉 Choose based on your level and your supervisor’s requirements"
+  },
+  "slide9": {
+    "title": "Team collaboration",
+    "intro": "In a team-based thesis project, good organization is essential.",
+    "imageAlt": "Illustration for teamwork and collaboration on a thesis project",
+    "rolesHeading": "🤝 Role distribution",
+    "rolesBullets": [
+      { "before": "One member may focus more on ", "emphasis": "research" },
+      { "before": "Another may focus more on ", "emphasis": "writing" },
+      { "plain": "Tasks can be divided based on individual strengths" }
+    ],
+    "collabHeading": "🔄 Continuous collaboration",
+    "collabBullets": [
+      { "plain": "Regularly exchange ideas" },
+      { "before": "Give and receive ", "emphasis": "constructive feedback" },
+      { "plain": "Review and improve the work together" }
+    ],
+    "timeHeading": "⏱️ Time management",
+    "timeBullets": [
+      { "before": "Set clear ", "emphasis": "deadlines" },
+      { "plain": "Track project progress" }
+    ],
+    "supervisorHeading": "👨‍🏫 Communication with supervisor",
+    "supervisorBullets": [
+      { "before": "Share ", "emphasis": "regular updates" },
+      { "plain": "Ask for feedback to stay on track" }
+    ],
+    "closingBefore": "👉 Good collaboration = ",
+    "closingEmphasis": "more efficiency and better quality"
+  },
+  "slide10": {
+    "title": "Thesis structure",
+    "intro": "A final year thesis follows a clear and logical structure:",
+    "mainHeading": "📄 Main elements:",
+    "mainBullets": [
+      { "emphasis": "Preface", "tail": "Personal context" },
+      { "emphasis": "Table of contents", "tail": "Document navigation" },
+      { "emphasis": "Abstract", "tail": "Objectives, results, and scope" }
+    ],
+    "scientificHeading": "📚 Scientific content:",
+    "scientificBullets": [
+      { "emphasis": "Introduction", "tail": "Objectives and methodology" },
+      { "emphasis": "Main body", "tail": "Development of the work" },
+      { "emphasis": "Conclusion", "tail": "Results and impact" }
+    ],
+    "additionalHeading": "📎 Additional elements:",
+    "additionalBullets": [
+      { "emphasis": "Sources list", "tail": "Data justification" },
+      { "emphasis": "Bibliography", "tail": "References used" },
+      { "emphasis": "Index", "tail": "Navigation aid" },
+      { "emphasis": "Appendices", "tail": "Additional data" }
+    ],
+    "closingBefore": "👉 A good thesis = ",
+    "closingEmphasis": "clear structure + coherent content"
+  },
+  "slide11": {
+    "title": "Example: Good vs Bad Abstract",
+    "badHeading": "❌ Bad example",
+    "badBody": "This project is about artificial intelligence and its use in different fields. We tried several methods and got interesting results. This work is important and can be improved in the future.",
+    "problemsHeading": "🔴 Problems:",
+    "problemsBullets": [
+      { "before": "Too ", "emphasis": "general and vague" },
+      { "before": "No clear ", "emphasis": "objective" },
+      { "plain": "Methodology not explained" },
+      { "before": "Results ", "emphasis": "not specific" },
+      { "plain": "No data or evidence" }
+    ]
+  },
+  "slide12": {
+    "title": "Example: Good vs Bad Abstract",
+    "goodHeading": "✅ Good example",
+    "goodBody": "This thesis proposes a neural network-based classification model for fraud detection. A dataset of 50,000 transactions was used, and an optimized CNN architecture was applied. The model achieved 94% accuracy, improving existing methods by 12%. These results demonstrate the model’s effectiveness in real-world scenarios."
+  },
+  "slide13": {
+    "title": "Example: Good vs Bad Abstract",
+    "strengthsHeading": "🟢 Strengths:",
+    "strengthsBullets": [
+      { "before": "Clear and precise ", "emphasis": "objective" },
+      { "before": "Well-defined ", "emphasis": "methodology" },
+      { "before": "", "emphasis": "Quantified results" },
+      { "before": "Measurable ", "emphasis": "contribution" },
+      { "before": "Professional ", "emphasis": "scientific language" }
+    ]
+  },
+  "slide14": {
+    "title": "Learning Excel and LaTeX takes time",
+    "introBefore": "Mastering tools like ",
+    "introEmphasis1": "Excel",
+    "introBetween": " and ",
+    "introEmphasis2": "LaTeX",
+    "introAfter": " does not happen in one day.",
+    "realityHeading": "📊 Reality:",
+    "realityBullets": [
+      { "before": "Excel requires time to master ", "emphasis": "formulas, charts, and data analysis" },
+      { "before": "LaTeX requires learning a ", "emphasis": "code-based logic" },
+      { "plain": "Mistakes are part of the learning process" }
+    ],
+    "importantHeading": "🚀 Important:",
+    "importantBullets": [
+      "Perfection is not immediate",
+      "Improvement is gradual",
+      "Each attempt brings you closer to better results"
+    ],
+    "closingBefore": "👉 The goal is to ",
+    "closingEmphasis": "improve",
+    "closingAfter": ", not to be perfect from the start"
+  },
+  "slide15": {
+    "title": "How to cite properly",
+    "inTextHeading": "✍️ In-text citation (inside a paragraph)",
+    "inTextBullets": [
+      "According to Dupont (2020), artificial intelligence improves fraud detection.",
+      "Artificial intelligence improves fraud detection (Dupont, 2020)."
+    ],
+    "inTextTipBefore": "👉 Use: ",
+    "inTextTipEmphasis": "(Author, year)",
+    "refHeading": "📚 In the reference list",
+    "refExampleLead": "Dupont, J. (2020). ",
+    "refExampleTitle": "Analysis of Intelligent Systems",
+    "refExampleTail": ". Paris: Science Editions.",
+    "formatLabel": "👉 Format:",
+    "formatPattern": "Author. (Year). Title. Publisher / Journal"
+  },
+  "slide16": {
+    "title": "Conclusion",
+    "intro": "In this workshop, we covered the key elements to succeed in your thesis and defense:",
+    "bullets": [
+      { "before": "Understanding and clearly presenting your ", "emphasis": "problem" },
+      { "before": "Using ", "emphasis": "reliable sources" },
+      { "before": "Structuring your ", "emphasis": "thesis properly" },
+      { "before": "Writing in a ", "emphasis": "scientific and clear", "after": " way" },
+      { "plain": "Collaborating effectively as a team" },
+      { "before": "Gradually mastering tools (", "emphasis": "Excel, LaTeX", "after": ")" }
+    ],
+    "closingBefore": "👉 The key to success is: ",
+    "closingEmphasis": "preparation, organization, and practice"
+  },
+  "ui": {
+    "language": "Language",
+    "rotateTitle": "Use landscape",
+    "rotateBody": "This deck is authored for a wide canvas. Rotate your phone for the best layout.",
+    "continue": "Continue",
+    "lockLandscape": "Try locking to landscape",
+    "slideLabel": "Slide",
+    "of": "of",
+    "next": "Next",
+    "prev": "Back",
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  }
+}
